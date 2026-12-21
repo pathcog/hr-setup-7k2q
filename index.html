@@ -1460,8 +1460,10 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
     .then(function(r){return r.json().catch(function(){return {};});})
     .then(function(j){
       btn.disabled=false;
-      if(j&&(j.success===true||j.success==='true')){ var m=(j.message||''); st.textContent=/activat|confirm/i.test(m)?L().confirm:L().sent; }
-      else { st.textContent=L().failed; showOut(b); }
+      var m=(j&&j.message)||''; var act=/activat|confirm/i.test(m);
+      if(j&&(j.success===true||j.success==='true')&&!act){ st.textContent=L().sent; }
+      else if(act){ st.textContent=L().confirm; showOut(b); }
+      else { st.textContent=L().failed+(m?' ['+m.slice(0,120)+']':''); showOut(b); }
     })
     .catch(function(){btn.disabled=false; st.textContent=L().failed; showOut(b);});
   });
