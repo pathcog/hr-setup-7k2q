@@ -63,6 +63,8 @@ legend{font-weight:600;color:var(--fg);padding:0 6px;max-width:100%}
 html[lang=ar] .lbl{letter-spacing:0;font-size:12px;text-transform:none}
 .choices{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:8px;color:var(--fg)}
 .choices label{cursor:pointer}
+.cmt{display:block;font-size:12px;color:var(--gold);letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+html[lang=ar] .cmt{letter-spacing:0;text-transform:none;font-size:13px}
 input[type=radio]{accent-color:var(--gold)}
 .filesbox{background:var(--panel);border:1px solid var(--golddim);padding:6px 18px 12px}
 .filesbox li{margin:6px 0}.filesbox li::marker,ol li::marker{color:var(--gold)}
@@ -89,7 +91,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <h1><span class="en">HR and payroll: what we need from you</span><span class="ar">الموارد البشرية والمرتبات: ما نحتاجه منكم</span></h1>
 <p class="sub"><span class="en">So that Pathcog follows your rules exactly.</span><span class="ar">حتى يتبع Pathcog قواعدكم بالضبط.</span></p>
 <div class="note">
-<p><span class="en"><strong>How to answer.</strong> Most questions have a <em>default</em>, which is what we plan to build unless you say otherwise. Tick <em>Default is right</em>, or tick <em>Different</em> and write your rule. Questions with <em>No default</em> need your answer in the box.</span><span class="ar"><strong>كيف تجيبون.</strong> لمعظم الأسئلة <em>إجابة افتراضية</em>، وهي ما سنبنيه ما لم تخبرونا بغيره. اختاروا <em>الافتراضي صحيح</em>، أو اختاروا <em>مختلف</em> واكتبوا قاعدتكم. الأسئلة التي عليها <em>لا يوجد افتراضي</em> تحتاج إجابتكم في الخانة.</span></p>
+<p><span class="en"><strong>How to answer.</strong> Most questions have a <em>default</em>, which is what we plan to build unless you say otherwise. Tick <em>Default is right</em>, or tick <em>Different</em> and write your rule. Questions with <em>No default</em> need your answer in the box. <strong>Please write as much as you can in the box under each question</strong>: details, examples, exceptions and comments. It helps us a lot, even when the default is right.</span><span class="ar"><strong>كيف تجيبون.</strong> لمعظم الأسئلة <em>إجابة افتراضية</em>، وهي ما سنبنيه ما لم تخبرونا بغيره. اختاروا <em>الافتراضي صحيح</em>، أو اختاروا <em>مختلف</em> واكتبوا قاعدتكم. الأسئلة التي عليها <em>لا يوجد افتراضي</em> تحتاج إجابتكم في الخانة. <strong>من فضلكم اكتبوا أكبر قدر ممكن في الخانة تحت كل سؤال</strong>: تفاصيل وأمثلة واستثناءات وملاحظات. هذا يفيدنا كثيراً حتى لو كان الافتراضي صحيحاً.</span></p>
 <p><span class="en">Questions marked <span class="star">&#9733;</span> (41 of 128) are the ones we need first. Please do not guess numbers: for tax and insurance, give the figures you really apply. Your answers stay in this browser until you send them, so you can come back later.</span><span class="ar">الأسئلة التي عليها <span class="star">&#9733;</span> (41 من 128) هي التي نحتاجها أولاً. من فضلكم لا تخمّنوا الأرقام: في الضرائب والتأمينات اذكروا الأرقام التي تطبقونها فعلاً. تبقى إجاباتكم في هذا المتصفح حتى ترسلوها، ويمكنكم العودة لاحقاً.</span></p>
 <p><span class="en"><strong>When you finish:</strong> press <em>Send my answers</em>. They arrive by email at <span class="addr">contact@pathcog.com</span>.</span><span class="ar"><strong>عند الانتهاء:</strong> اضغطوا <em>إرسال إجاباتي</em>. تصل الإجابات بالبريد الإلكتروني إلى <span class="addr">contact@pathcog.com</span>.</span></p>
 </div>
@@ -107,7 +109,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-A1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-A1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-A1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-A1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-A1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-A2" data-key="A2" data-title="Work week" data-pri="1">
 <legend><span class="num">A2</span><span class="star">&#9733;</span> <span class="en">Work week</span><span class="ar">أسبوع العمل</span></legend>
@@ -117,7 +120,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-A2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-A2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-A2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-A2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-A2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-A3" data-key="A3" data-title="Official working hours" data-pri="1">
 <legend><span class="num">A3</span><span class="star">&#9733;</span> <span class="en">Official working hours</span><span class="ar">ساعات العمل الرسمية</span></legend>
@@ -127,7 +131,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-A3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-A3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-A3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-A3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-A3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-A4" data-key="A4" data-title="Shifts" data-pri="1">
 <legend><span class="num">A4</span><span class="star">&#9733;</span> <span class="en">Shifts</span><span class="ar">الورديات</span></legend>
@@ -137,7 +142,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-A4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-A4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-A4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-A4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-A4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-A5" data-key="A5" data-title="Public and religious holidays" data-pri="0">
 <legend><span class="num">A5</span> <span class="en">Public and religious holidays</span><span class="ar">الإجازات الرسمية والدينية</span></legend>
@@ -147,7 +153,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-A5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-A5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-A5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-A5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-A5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-A6" data-key="A6" data-title="Ramadan hours" data-pri="0">
 <legend><span class="num">A6</span> <span class="en">Ramadan hours</span><span class="ar">ساعات العمل في رمضان</span></legend>
@@ -157,7 +164,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-A6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-A6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-A6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-A6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-A6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-A7" data-key="A7" data-title="Other sites or branches besides El Obour" data-pri="0">
 <legend><span class="num">A7</span> <span class="en">Other sites or branches besides El Obour</span><span class="ar">مواقع أو فروع أخرى غير العبور</span></legend>
@@ -167,7 +175,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-A7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-A7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-A7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-A7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-A7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-B"><h2><span class="tag">B</span><span class="en">Organization</span><span class="ar">الهيكل التنظيمي</span></h2>
@@ -178,7 +187,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-B1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-B1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-B1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-B1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-B1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-B2" data-key="B2" data-title="Job titles in each department" data-pri="1">
 <legend><span class="num">B2</span><span class="star">&#9733;</span> <span class="en">Job titles in each department</span><span class="ar">المسميات الوظيفية في كل قسم</span></legend>
@@ -187,7 +197,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-B2" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-B2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-B2" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-B2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-B2" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-B3" data-key="B3" data-title="Who approves leave and overtime, per department" data-pri="0">
 <legend><span class="num">B3</span> <span class="en">Who approves leave and overtime, per department</span><span class="ar">من يعتمد الإجازات والعمل الإضافي في كل قسم</span></legend>
@@ -197,7 +208,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-B3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-B3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-B3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-B3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-B3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-B4" data-key="B4" data-title="Production lines: how many, their names and the supervisor of each" data-pri="0">
 <legend><span class="num">B4</span> <span class="en">Production lines: how many, their names and the supervisor of each</span><span class="ar">خطوط الإنتاج: عددها وأسماؤها ومشرف كل خط</span></legend>
@@ -206,7 +218,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-B4" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-B4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-B4" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-B4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-B4" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-B5" data-key="B5" data-title="Labour cost per department" data-pri="0">
 <legend><span class="num">B5</span> <span class="en">Labour cost per department</span><span class="ar">تكلفة العمالة لكل قسم</span></legend>
@@ -216,7 +229,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-B5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-B5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-B5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-B5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-B5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-B6" data-key="B6" data-title="Job grades or salary bands" data-pri="0">
 <legend><span class="num">B6</span> <span class="en">Job grades or salary bands</span><span class="ar">الدرجات الوظيفية أو شرائح الأجور</span></legend>
@@ -226,7 +240,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-B6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-B6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-B6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-B6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-B6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-C"><h2><span class="tag">C</span><span class="en">Employee records</span><span class="ar">سجلات الموظفين</span></h2>
@@ -238,7 +253,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-C2" data-key="C2" data-title="Information kept per employee. We have: Arabic and English name, phone, hire date, department, position, employment type, national ID, emergency contact. Which of these do you also need: address, birth date, marital status, children and dependents, education, military service status, blood group, uniform and shoe size, photo?" data-pri="0">
 <legend><span class="num">C2</span> <span class="en">Information kept per employee. We have: Arabic and English name, phone, hire date, department, position, employment type, national ID, emergency contact. Which of these do you also need: address, birth date, marital status, children and dependents, education, military service status, blood group, uniform and shoe size, photo?</span><span class="ar">البيانات التي تُحفظ لكل موظف. لدينا: الاسم بالعربية والإنجليزية، الهاتف، تاريخ التعيين، القسم، الوظيفة، نوع التعاقد، الرقم القومي، جهة الاتصال في الطوارئ. ما الذي تحتاجونه أيضاً: العنوان، تاريخ الميلاد، الحالة الاجتماعية، الأبناء والمعالون، المؤهل، موقف التجنيد، فصيلة الدم، مقاس الزي والحذاء، الصورة؟</span></legend>
@@ -248,7 +264,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-C3" data-key="C3" data-title="Documents kept for each employee, with expiry alerts (national ID, health card, insurance papers, contract, medical test, training certificates, driving licence)" data-pri="0">
 <legend><span class="num">C3</span> <span class="en">Documents kept for each employee, with expiry alerts (national ID, health card, insurance papers, contract, medical test, training certificates, driving licence)</span><span class="ar">المستندات المحفوظة لكل موظف مع تنبيهات انتهاء الصلاحية (البطاقة الشخصية، البطاقة الصحية، أوراق التأمين، العقد، الفحص الطبي، شهادات التدريب، رخصة القيادة)</span></legend>
@@ -258,7 +275,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-C4" data-key="C4" data-title="Who may see national ID and bank details" data-pri="1">
 <legend><span class="num">C4</span><span class="star">&#9733;</span> <span class="en">Who may see national ID and bank details</span><span class="ar">من يحق له الاطلاع على الرقم القومي وبيانات البنك</span></legend>
@@ -268,7 +286,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-C5" data-key="C5" data-title="Probation period" data-pri="0">
 <legend><span class="num">C5</span> <span class="en">Probation period</span><span class="ar">فترة الاختبار</span></legend>
@@ -278,7 +297,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-C6" data-key="C6" data-title="Foreign workers (work permits and residence)" data-pri="0">
 <legend><span class="num">C6</span> <span class="en">Foreign workers (work permits and residence)</span><span class="ar">العمالة الأجنبية (تصاريح العمل والإقامة)</span></legend>
@@ -288,7 +308,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-C7" data-key="C7" data-title="Employee badges or ID cards printed from the system" data-pri="0">
 <legend><span class="num">C7</span> <span class="en">Employee badges or ID cards printed from the system</span><span class="ar">بطاقات التعريف أو الشارات المطبوعة من النظام</span></legend>
@@ -298,7 +319,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-C8" data-key="C8" data-title="Do employees get their own login (to see payslips or ask for leave)?" data-pri="0">
 <legend><span class="num">C8</span> <span class="en">Do employees get their own login (to see payslips or ask for leave)?</span><span class="ar">هل يحصل الموظفون على حساب دخول خاص بهم (لمشاهدة قسيمة المرتب أو طلب إجازة)؟</span></legend>
@@ -308,7 +330,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-C8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-C8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-C8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-C8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-C8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-D"><h2><span class="tag">D</span><span class="en">Contracts and employment types</span><span class="ar">العقود وأنواع التعاقد</span></h2>
@@ -320,7 +343,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-D1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-D1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-D1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-D1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-D1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-D2" data-key="D2" data-title="Fixed-term contracts: alerts before they end" data-pri="0">
 <legend><span class="num">D2</span> <span class="en">Fixed-term contracts: alerts before they end</span><span class="ar">العقود محددة المدة: التنبيه قبل انتهائها</span></legend>
@@ -330,7 +354,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-D2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-D2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-D2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-D2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-D2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-D3" data-key="D3" data-title="Scanned contract attached to the employee record" data-pri="0">
 <legend><span class="num">D3</span> <span class="en">Scanned contract attached to the employee record</span><span class="ar">نسخة العقد الممسوحة ضوئياً ضمن ملف الموظف</span></legend>
@@ -340,7 +365,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-D3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-D3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-D3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-D3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-D3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-D4" data-key="D4" data-title="History of salary changes" data-pri="0">
 <legend><span class="num">D4</span> <span class="en">History of salary changes</span><span class="ar">سجل تغييرات المرتب</span></legend>
@@ -350,7 +376,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-D4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-D4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-D4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-D4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-D4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-D5" data-key="D5" data-title="Annual raises: date, rule and who approves" data-pri="0">
 <legend><span class="num">D5</span> <span class="en">Annual raises: date, rule and who approves</span><span class="ar">العلاوات السنوية: التاريخ والقاعدة ومن يعتمد</span></legend>
@@ -359,7 +386,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-D5" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-D5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-D5" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-D5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-D5" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-D6" data-key="D6" data-title="Promotions and transfers between departments: who approves" data-pri="0">
 <legend><span class="num">D6</span> <span class="en">Promotions and transfers between departments: who approves</span><span class="ar">الترقيات والنقل بين الأقسام: من يعتمد</span></legend>
@@ -369,7 +397,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-D6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-D6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-D6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-D6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-D6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-D7" data-key="D7" data-title="Workers from an agency or contractors" data-pri="0">
 <legend><span class="num">D7</span> <span class="en">Workers from an agency or contractors</span><span class="ar">عمالة من شركات توريد العمالة أو المقاولون</span></legend>
@@ -379,7 +408,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-D7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-D7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-D7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-D7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-D7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-E"><h2><span class="tag">E</span><span class="en">Shifts and attendance rules</span><span class="ar">الورديات وقواعد الحضور</span></h2>
@@ -390,7 +420,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-E1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-E1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-E2" data-key="E2" data-title="Grace period for lateness" data-pri="1">
 <legend><span class="num">E2</span><span class="star">&#9733;</span> <span class="en">Grace period for lateness</span><span class="ar">فترة السماح للتأخير</span></legend>
@@ -400,7 +431,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-E3" data-key="E3" data-title="Deduction for lateness after the grace period (minutes late and the penalty: a quarter, half or full day)" data-pri="1">
 <legend><span class="num">E3</span><span class="star">&#9733;</span> <span class="en">Deduction for lateness after the grace period (minutes late and the penalty: a quarter, half or full day)</span><span class="ar">الخصم عن التأخير بعد فترة السماح (الدقائق والجزاء: ربع يوم أو نصف يوم أو يوم كامل)</span></legend>
@@ -410,7 +442,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-E4" data-key="E4" data-title="Leaving early" data-pri="0">
 <legend><span class="num">E4</span> <span class="en">Leaving early</span><span class="ar">الانصراف المبكر</span></legend>
@@ -420,7 +453,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-E5" data-key="E5" data-title="Absence without permission: what is deducted" data-pri="1">
 <legend><span class="num">E5</span><span class="star">&#9733;</span> <span class="en">Absence without permission: what is deducted</span><span class="ar">الغياب بدون إذن: ما الذي يُخصم</span></legend>
@@ -430,7 +464,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-E6" data-key="E6" data-title="Short permission during the day (leave for a few hours)" data-pri="0">
 <legend><span class="num">E6</span> <span class="en">Short permission during the day (leave for a few hours)</span><span class="ar">الإذن القصير أثناء اليوم (الانصراف لبضع ساعات)</span></legend>
@@ -440,7 +475,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-E7" data-key="E7" data-title="Working on the weekly rest day or a public holiday" data-pri="1">
 <legend><span class="num">E7</span><span class="star">&#9733;</span> <span class="en">Working on the weekly rest day or a public holiday</span><span class="ar">العمل في يوم الراحة الأسبوعية أو الإجازة الرسمية</span></legend>
@@ -450,7 +486,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-E8" data-key="E8" data-title="Night shift allowance" data-pri="0">
 <legend><span class="num">E8</span> <span class="en">Night shift allowance</span><span class="ar">بدل العمل الليلي</span></legend>
@@ -460,7 +497,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-E9" data-key="E9" data-title="Employees who work outside the factory (trips, errands)" data-pri="0">
 <legend><span class="num">E9</span> <span class="en">Employees who work outside the factory (trips, errands)</span><span class="ar">الموظفون الذين يعملون خارج المصنع (مأموريات ومشاوير)</span></legend>
@@ -470,7 +508,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E9" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E9" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E9" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E9"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E9" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-E10" data-key="E10" data-title="Who corrects attendance mistakes (missed punch) and by what date" data-pri="0">
 <legend><span class="num">E10</span> <span class="en">Who corrects attendance mistakes (missed punch) and by what date</span><span class="ar">من يصحّح أخطاء الحضور (نسيان البصمة) وقبل أي تاريخ</span></legend>
@@ -480,7 +519,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E10" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E10" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E10" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E10"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E10" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-E11" data-key="E11" data-title="Monthly attendance closing date" data-pri="0">
 <legend><span class="num">E11</span> <span class="en">Monthly attendance closing date</span><span class="ar">تاريخ إقفال الحضور الشهري</span></legend>
@@ -490,7 +530,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E11" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E11" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E11" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E11"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E11" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-E12" data-key="E12" data-title="How lateness is counted" data-pri="0">
 <legend><span class="num">E12</span> <span class="en">How lateness is counted</span><span class="ar">طريقة احتساب التأخير</span></legend>
@@ -500,7 +541,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-E12" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-E12" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-E12" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-E12"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-E12" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-F"><h2><span class="tag">F</span><span class="en">Time clock</span><span class="ar">جهاز الحضور والانصراف</span></h2>
@@ -511,7 +553,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-F1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-F1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-F1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-F1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-F1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-F2" data-key="F2" data-title="Does it export a CSV or Excel file? Which columns (employee number, date, time, in or out)? Please send a sample file." data-pri="1">
 <legend><span class="num">F2</span><span class="star">&#9733;</span> <span class="en">Does it export a CSV or Excel file? Which columns (employee number, date, time, in or out)? Please send a sample file.</span><span class="ar">هل يصدّر ملف CSV أو Excel؟ وما الأعمدة (رقم الموظف، التاريخ، الوقت، دخول أو خروج)؟ من فضلكم أرسلوا ملفاً نموذجياً.</span></legend>
@@ -521,7 +564,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-F2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-F2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-F2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-F2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-F2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-F3" data-key="F3" data-title="How often can you export (daily or only monthly)" data-pri="0">
 <legend><span class="num">F3</span> <span class="en">How often can you export (daily or only monthly)</span><span class="ar">كم مرة يمكنكم التصدير (يومياً أم شهرياً فقط)</span></legend>
@@ -531,7 +575,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-F3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-F3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-F3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-F3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-F3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-F4" data-key="F4" data-title="How people punch (fingerprint, card or face)" data-pri="0">
 <legend><span class="num">F4</span> <span class="en">How people punch (fingerprint, card or face)</span><span class="ar">طريقة البصمة (بصمة إصبع أو كارت أو وجه)</span></legend>
@@ -540,7 +585,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-F4" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-F4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-F4" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-F4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-F4" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-F5" data-key="F5" data-title="Staff who do not punch (office, managers)" data-pri="0">
 <legend><span class="num">F5</span> <span class="en">Staff who do not punch (office, managers)</span><span class="ar">العاملون الذين لا يبصمون (المكتب، المديرون)</span></legend>
@@ -550,7 +596,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-F5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-F5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-F5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-F5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-F5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-F6" data-key="F6" data-title="What you do today when someone forgets to punch" data-pri="0">
 <legend><span class="num">F6</span> <span class="en">What you do today when someone forgets to punch</span><span class="ar">ما تفعلونه اليوم عندما ينسى أحد البصمة</span></legend>
@@ -560,7 +607,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-F6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-F6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-F6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-F6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-F6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-G"><h2><span class="tag">G</span><span class="en">Overtime</span><span class="ar">العمل الإضافي</span></h2>
@@ -572,7 +620,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-G1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-G1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-G1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-G1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-G1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-G2" data-key="G2" data-title="Overtime multipliers (ordinary day, weekly rest day, public holiday, night)" data-pri="1">
 <legend><span class="num">G2</span><span class="star">&#9733;</span> <span class="en">Overtime multipliers (ordinary day, weekly rest day, public holiday, night)</span><span class="ar">معاملات العمل الإضافي (يوم عادي، يوم الراحة الأسبوعية، إجازة رسمية، ليلاً)</span></legend>
@@ -581,7 +630,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-G2" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-G2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-G2" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-G2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-G2" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-G3" data-key="G3" data-title="Overtime limits per day and per month" data-pri="0">
 <legend><span class="num">G3</span> <span class="en">Overtime limits per day and per month</span><span class="ar">حدود العمل الإضافي يومياً وشهرياً</span></legend>
@@ -591,7 +641,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-G3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-G3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-G3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-G3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-G3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-G4" data-key="G4" data-title="Rounding of overtime" data-pri="0">
 <legend><span class="num">G4</span> <span class="en">Rounding of overtime</span><span class="ar">تقريب العمل الإضافي</span></legend>
@@ -601,7 +652,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-G4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-G4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-G4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-G4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-G4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-G5" data-key="G5" data-title="Paid in money or given back as days off" data-pri="0">
 <legend><span class="num">G5</span> <span class="en">Paid in money or given back as days off</span><span class="ar">الدفع نقداً أم يوم راحة بدلاً منه</span></legend>
@@ -611,7 +663,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-G5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-G5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-G5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-G5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-G5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-G6" data-key="G6" data-title="Which pay the overtime hour is based on (basic only, or basic plus allowances)" data-pri="1">
 <legend><span class="num">G6</span><span class="star">&#9733;</span> <span class="en">Which pay the overtime hour is based on (basic only, or basic plus allowances)</span><span class="ar">الأجر الذي تُحسب عليه ساعة العمل الإضافي (الأساسي فقط أم الأساسي مع البدلات)</span></legend>
@@ -620,7 +673,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-G6" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-G6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-G6" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-G6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-G6" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-G7" data-key="G7" data-title="Do salaried office staff get overtime" data-pri="0">
 <legend><span class="num">G7</span> <span class="en">Do salaried office staff get overtime</span><span class="ar">هل يستحق موظفو المكتب بالمرتب الشهري عملاً إضافياً</span></legend>
@@ -630,7 +684,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-G7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-G7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-G7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-G7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-G7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-H"><h2><span class="tag">H</span><span class="en">Leave and holidays</span><span class="ar">الإجازات</span></h2>
@@ -642,7 +697,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-H2" data-key="H2" data-title="Annual leave days (by years of service and age)" data-pri="1">
 <legend><span class="num">H2</span><span class="star">&#9733;</span> <span class="en">Annual leave days (by years of service and age)</span><span class="ar">أيام الإجازة السنوية (حسب سنوات الخدمة والسن)</span></legend>
@@ -651,7 +707,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H2" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-H2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H2" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-H2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H2" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-H3" data-key="H3" data-title="Casual leave days per year" data-pri="0">
 <legend><span class="num">H3</span> <span class="en">Casual leave days per year</span><span class="ar">أيام الإجازة العارضة في السنة</span></legend>
@@ -660,7 +717,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H3" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-H3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H3" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-H3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H3" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-H4" data-key="H4" data-title="Sick leave: days, percentage of pay by stage, and when a medical certificate is required" data-pri="1">
 <legend><span class="num">H4</span><span class="star">&#9733;</span> <span class="en">Sick leave: days, percentage of pay by stage, and when a medical certificate is required</span><span class="ar">الإجازة المرضية: عدد الأيام ونسبة الأجر في كل مرحلة ومتى تُطلب شهادة طبية</span></legend>
@@ -669,7 +727,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H4" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-H4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H4" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-H4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H4" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-H5" data-key="H5" data-title="Maternity and childbirth leave: days and pay" data-pri="0">
 <legend><span class="num">H5</span> <span class="en">Maternity and childbirth leave: days and pay</span><span class="ar">إجازة الوضع والولادة: الأيام والأجر</span></legend>
@@ -679,7 +738,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-H6" data-key="H6" data-title="Unused annual leave" data-pri="0">
 <legend><span class="num">H6</span> <span class="en">Unused annual leave</span><span class="ar">رصيد الإجازة السنوية غير المستخدم</span></legend>
@@ -689,7 +749,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-H7" data-key="H7" data-title="How a leave request moves" data-pri="0">
 <legend><span class="num">H7</span> <span class="en">How a leave request moves</span><span class="ar">مسار طلب الإجازة</span></legend>
@@ -699,7 +760,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-H8" data-key="H8" data-title="Periods when leave is not allowed (peak production)" data-pri="0">
 <legend><span class="num">H8</span> <span class="en">Periods when leave is not allowed (peak production)</span><span class="ar">فترات لا تُمنح فيها إجازات (ذروة الإنتاج)</span></legend>
@@ -709,7 +771,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-H9" data-key="H9" data-title="Leave in half days or hours" data-pri="0">
 <legend><span class="num">H9</span> <span class="en">Leave in half days or hours</span><span class="ar">الإجازة بنصف يوم أو بالساعات</span></legend>
@@ -719,7 +782,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H9" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H9" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H9" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H9"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H9" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-H10" data-key="H10" data-title="Opening leave balances on the go-live date" data-pri="1">
 <legend><span class="num">H10</span><span class="star">&#9733;</span> <span class="en">Opening leave balances on the go-live date</span><span class="ar">أرصدة الإجازات الافتتاحية في يوم بدء التشغيل</span></legend>
@@ -729,7 +793,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H10" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H10" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H10" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H10"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H10" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-H11" data-key="H11" data-title="Leave year" data-pri="0">
 <legend><span class="num">H11</span> <span class="en">Leave year</span><span class="ar">سنة الإجازة</span></legend>
@@ -739,7 +804,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-H11" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-H11" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-H11" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-H11"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-H11" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-I"><h2><span class="tag">I</span><span class="en">Pay structure</span><span class="ar">هيكل الأجر</span></h2>
@@ -750,7 +816,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-I1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-I1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-I2" data-key="I2" data-title="For each pay item: is it subject to income tax, and is it included in the insured wage?" data-pri="1">
 <legend><span class="num">I2</span><span class="star">&#9733;</span> <span class="en">For each pay item: is it subject to income tax, and is it included in the insured wage?</span><span class="ar">لكل بند: هل يخضع لضريبة الدخل، وهل يدخل في الأجر التأميني؟</span></legend>
@@ -760,7 +827,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-I2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-I2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-I3" data-key="I3" data-title="How the insured wage is set for each person" data-pri="1">
 <legend><span class="num">I3</span><span class="star">&#9733;</span> <span class="en">How the insured wage is set for each person</span><span class="ar">كيف يُحدَّد الأجر التأميني لكل شخص</span></legend>
@@ -770,7 +838,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-I3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-I3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-I4" data-key="I4" data-title="How many workers are paid monthly, daily and hourly. For daily workers, is the day rate the monthly pay divided by 30 or by 26?" data-pri="1">
 <legend><span class="num">I4</span><span class="star">&#9733;</span> <span class="en">How many workers are paid monthly, daily and hourly. For daily workers, is the day rate the monthly pay divided by 30 or by 26?</span><span class="ar">عدد العاملين بالشهر وباليومية وبالساعة. وللعاملين باليومية: هل تُحسب اليومية بقسمة المرتب الشهري على 30 أم على 26؟</span></legend>
@@ -780,7 +849,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-I4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-I4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-I5" data-key="I5" data-title="Bonuses (annual, Eid, profit share): rules and timing" data-pri="0">
 <legend><span class="num">I5</span> <span class="en">Bonuses (annual, Eid, profit share): rules and timing</span><span class="ar">المكافآت (السنوية، العيد، المشاركة في الأرباح): القواعد والتوقيت</span></legend>
@@ -789,7 +859,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I5" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-I5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I5" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-I5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I5" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-I6" data-key="I6" data-title="Attendance bonus: how many late days or absences cancel it" data-pri="0">
 <legend><span class="num">I6</span> <span class="en">Attendance bonus: how many late days or absences cancel it</span><span class="ar">حافز الحضور: كم يوم تأخير أو غياب يُلغيه</span></legend>
@@ -798,7 +869,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I6" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-I6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I6" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-I6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I6" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-I7" data-key="I7" data-title="Production incentives by line or target" data-pri="0">
 <legend><span class="num">I7</span> <span class="en">Production incentives by line or target</span><span class="ar">حوافز الإنتاج حسب الخط أو المستهدف</span></legend>
@@ -808,7 +880,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-I7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-I7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-I8" data-key="I8" data-title="Pay in other currencies" data-pri="0">
 <legend><span class="num">I8</span> <span class="en">Pay in other currencies</span><span class="ar">الدفع بعملات أخرى</span></legend>
@@ -818,7 +891,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-I8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-I8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-I9" data-key="I9" data-title="Pay for people who join or leave in the middle of a month" data-pri="0">
 <legend><span class="num">I9</span> <span class="en">Pay for people who join or leave in the middle of a month</span><span class="ar">أجر من يلتحق بالعمل أو يتركه في منتصف الشهر</span></legend>
@@ -828,7 +902,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I9" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-I9" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I9" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-I9"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I9" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-I10" data-key="I10" data-title="Rounding of amounts" data-pri="0">
 <legend><span class="num">I10</span> <span class="en">Rounding of amounts</span><span class="ar">تقريب المبالغ</span></legend>
@@ -838,7 +913,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-I10" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-I10" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-I10" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-I10"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-I10" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-J"><h2><span class="tag">J</span><span class="en">Insurance, tax and statutory deductions</span><span class="ar">التأمينات والضرائب والاستقطاعات القانونية</span></h2>
@@ -849,7 +925,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-J1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-J1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-J2" data-key="J2" data-title="Who is insured" data-pri="1">
 <legend><span class="num">J2</span><span class="star">&#9733;</span> <span class="en">Who is insured</span><span class="ar">من يُؤمَّن عليه</span></legend>
@@ -859,7 +936,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-J2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-J2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-J3" data-key="J3" data-title="When insurance starts for a new hire" data-pri="0">
 <legend><span class="num">J3</span> <span class="en">When insurance starts for a new hire</span><span class="ar">متى يبدأ التأمين للموظف الجديد</span></legend>
@@ -869,7 +947,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-J3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-J3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-J4" data-key="J4" data-title="Income tax: the brackets, the personal exemption, and whether insurance is deducted before tax" data-pri="1">
 <legend><span class="num">J4</span><span class="star">&#9733;</span> <span class="en">Income tax: the brackets, the personal exemption, and whether insurance is deducted before tax</span><span class="ar">ضريبة الدخل: الشرائح والإعفاء الشخصي، وهل تُخصم التأمينات قبل الضريبة</span></legend>
@@ -878,7 +957,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J4" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-J4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J4" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-J4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J4" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-J5" data-key="J5" data-title="Martyrs fund and any other levy, and stamp duty on salaries" data-pri="1">
 <legend><span class="num">J5</span><span class="star">&#9733;</span> <span class="en">Martyrs fund and any other levy, and stamp duty on salaries</span><span class="ar">صندوق الشهداء وأي مساهمات أخرى، وضريبة الدمغة على المرتبات</span></legend>
@@ -887,7 +967,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J5" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-J5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J5" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-J5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J5" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-J6" data-key="J6" data-title="Comprehensive health insurance contributions" data-pri="0">
 <legend><span class="num">J6</span> <span class="en">Comprehensive health insurance contributions</span><span class="ar">اشتراكات التأمين الصحي الشامل</span></legend>
@@ -896,7 +977,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J6" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-J6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J6" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-J6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J6" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-J7" data-key="J7" data-title="Minimum wage you apply, and whether it is measured on gross or basic pay" data-pri="0">
 <legend><span class="num">J7</span> <span class="en">Minimum wage you apply, and whether it is measured on gross or basic pay</span><span class="ar">الحد الأدنى للأجور الذي تطبقونه، وهل يُقاس على الأجر الإجمالي أم الأساسي</span></legend>
@@ -905,7 +987,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J7" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-J7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J7" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-J7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J7" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-J8" data-key="J8" data-title="Who files the insurance and tax forms, and which forms" data-pri="0">
 <legend><span class="num">J8</span> <span class="en">Who files the insurance and tax forms, and which forms</span><span class="ar">من يقدّم نماذج التأمينات والضرائب، وأي نماذج</span></legend>
@@ -915,7 +998,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-J8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-J8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-J9" data-key="J9" data-title="Private medical insurance or other benefits for staff" data-pri="0">
 <legend><span class="num">J9</span> <span class="en">Private medical insurance or other benefits for staff</span><span class="ar">تأمين طبي خاص أو مزايا أخرى للعاملين</span></legend>
@@ -925,7 +1009,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-J9" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-J9" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-J9" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-J9"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-J9" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-K"><h2><span class="tag">K</span><span class="en">Deductions, loans and penalties</span><span class="ar">الخصومات والقروض والجزاءات</span></h2>
@@ -936,7 +1021,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-K1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-K1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-K2" data-key="K2" data-title="Maximum total deduction from one month's pay" data-pri="0">
 <legend><span class="num">K2</span> <span class="en">Maximum total deduction from one month's pay</span><span class="ar">الحد الأقصى للخصم الإجمالي من مرتب الشهر الواحد</span></legend>
@@ -946,7 +1032,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-K2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-K2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-K3" data-key="K3" data-title="Loans" data-pri="1">
 <legend><span class="num">K3</span><span class="star">&#9733;</span> <span class="en">Loans</span><span class="ar">القروض</span></legend>
@@ -956,7 +1043,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-K3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-K3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-K4" data-key="K4" data-title="Who approves a loan, and the maximum amount" data-pri="0">
 <legend><span class="num">K4</span> <span class="en">Who approves a loan, and the maximum amount</span><span class="ar">من يعتمد القرض وأقصى مبلغ</span></legend>
@@ -966,7 +1054,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-K4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-K4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-K5" data-key="K5" data-title="Salary advance inside the month" data-pri="0">
 <legend><span class="num">K5</span> <span class="en">Salary advance inside the month</span><span class="ar">سلفة المرتب داخل الشهر</span></legend>
@@ -976,7 +1065,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-K5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-K5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-K6" data-key="K6" data-title="Deduction for lost tools or uniform" data-pri="0">
 <legend><span class="num">K6</span> <span class="en">Deduction for lost tools or uniform</span><span class="ar">الخصم عن الأدوات أو الزي المفقود</span></legend>
@@ -986,7 +1076,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-K6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-K6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-K7" data-key="K7" data-title="Court-ordered or union deductions (for example alimony)" data-pri="0">
 <legend><span class="num">K7</span> <span class="en">Court-ordered or union deductions (for example alimony)</span><span class="ar">الخصومات بأحكام قضائية أو نقابية (مثل النفقة)</span></legend>
@@ -996,7 +1087,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-K7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-K7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-K8" data-key="K8" data-title="Other regular deductions (canteen, transport)" data-pri="0">
 <legend><span class="num">K8</span> <span class="en">Other regular deductions (canteen, transport)</span><span class="ar">خصومات منتظمة أخرى (الكافيتريا، المواصلات)</span></legend>
@@ -1006,7 +1098,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-K8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-K8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-K8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-K8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-K8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-L"><h2><span class="tag">L</span><span class="en">Payment and payslips</span><span class="ar">الصرف وقسائم المرتب</span></h2>
@@ -1018,7 +1111,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-L1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-L1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-L2" data-key="L2" data-title="Bank transfer file: which bank and the format. Please send a sample." data-pri="1">
 <legend><span class="num">L2</span><span class="star">&#9733;</span> <span class="en">Bank transfer file: which bank and the format. Please send a sample.</span><span class="ar">ملف التحويل البنكي: أي بنك وما الصيغة. من فضلكم أرسلوا نموذجاً.</span></legend>
@@ -1027,7 +1121,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L2" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-L2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L2" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-L2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L2" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-L3" data-key="L3" data-title="Payday" data-pri="0">
 <legend><span class="num">L3</span> <span class="en">Payday</span><span class="ar">يوم صرف المرتبات</span></legend>
@@ -1037,7 +1132,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-L3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-L3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-L4" data-key="L4" data-title="Payslip language and signature" data-pri="1">
 <legend><span class="num">L4</span><span class="star">&#9733;</span> <span class="en">Payslip language and signature</span><span class="ar">لغة قسيمة المرتب والتوقيع</span></legend>
@@ -1047,7 +1143,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-L4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-L4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-L5" data-key="L5" data-title="Lines shown on the payslip" data-pri="0">
 <legend><span class="num">L5</span> <span class="en">Lines shown on the payslip</span><span class="ar">البنود التي تظهر في قسيمة المرتب</span></legend>
@@ -1057,7 +1154,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-L5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-L5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-L6" data-key="L6" data-title="Sending payslips by WhatsApp or email" data-pri="0">
 <legend><span class="num">L6</span> <span class="en">Sending payslips by WhatsApp or email</span><span class="ar">إرسال قسائم المرتب بالواتساب أو البريد</span></legend>
@@ -1067,7 +1165,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-L6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-L6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-L7" data-key="L7" data-title="Extra payments in the middle of the month (a bonus or a correction)" data-pri="0">
 <legend><span class="num">L7</span> <span class="en">Extra payments in the middle of the month (a bonus or a correction)</span><span class="ar">مدفوعات إضافية في منتصف الشهر (مكافأة أو تصحيح)</span></legend>
@@ -1077,7 +1176,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-L7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-L7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-L8" data-key="L8" data-title="Control of cash payment" data-pri="0">
 <legend><span class="num">L8</span> <span class="en">Control of cash payment</span><span class="ar">ضبط الصرف النقدي</span></legend>
@@ -1087,7 +1187,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-L8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-L8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-L8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-L8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-L8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-M"><h2><span class="tag">M</span><span class="en">End of service</span><span class="ar">إنهاء الخدمة</span></h2>
@@ -1098,7 +1199,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-M1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-M1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-M1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-M1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-M1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-M2" data-key="M2" data-title="What you pay at the end of service (compensation rules)" data-pri="0">
 <legend><span class="num">M2</span> <span class="en">What you pay at the end of service (compensation rules)</span><span class="ar">ما تدفعونه عند انتهاء الخدمة (قواعد التعويض)</span></legend>
@@ -1107,7 +1209,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-M2" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-M2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-M2" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-M2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-M2" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-M3" data-key="M3" data-title="Unused leave at the end of service" data-pri="0">
 <legend><span class="num">M3</span> <span class="en">Unused leave at the end of service</span><span class="ar">الإجازات غير المستخدمة عند انتهاء الخدمة</span></legend>
@@ -1117,7 +1220,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-M3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-M3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-M3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-M3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-M3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-M4" data-key="M4" data-title="Clearance checklist (return tools, shoes, keys, locker, ID card)" data-pri="0">
 <legend><span class="num">M4</span> <span class="en">Clearance checklist (return tools, shoes, keys, locker, ID card)</span><span class="ar">قائمة إخلاء الطرف (إعادة الأدوات والحذاء والمفاتيح والدولاب وبطاقة التعريف)</span></legend>
@@ -1127,7 +1231,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-M4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-M4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-M4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-M4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-M4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-M5" data-key="M5" data-title="Who approves the final settlement" data-pri="0">
 <legend><span class="num">M5</span> <span class="en">Who approves the final settlement</span><span class="ar">من يعتمد التسوية النهائية</span></legend>
@@ -1137,7 +1242,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-M5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-M5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-M5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-M5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-M5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-M6" data-key="M6" data-title="Service certificate or experience letter" data-pri="0">
 <legend><span class="num">M6</span> <span class="en">Service certificate or experience letter</span><span class="ar">شهادة الخدمة أو الخبرة</span></legend>
@@ -1147,7 +1253,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-M6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-M6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-M6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-M6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-M6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-N"><h2><span class="tag">N</span><span class="en">Pay per pair (piece rate)</span><span class="ar">الأجر بالزوج (بالقطعة)</span></h2>
@@ -1159,7 +1266,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-N1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-N1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-N1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-N1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-N1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-N2" data-key="N2" data-title="If yes: the rate per pair by stage and model, group or individual, and how each person's output is counted" data-pri="0">
 <legend><span class="num">N2</span> <span class="en">If yes: the rate per pair by stage and model, group or individual, and how each person's output is counted</span><span class="ar">إن وُجدت: سعر الزوج لكل مرحلة وموديل، وهل هي جماعية أم فردية، وكيف يُحسب إنتاج كل شخص</span></legend>
@@ -1168,7 +1276,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-N2" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-N2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-N2" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-N2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-N2" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-N3" data-key="N3" data-title="Minimum guaranteed pay when output is low" data-pri="0">
 <legend><span class="num">N3</span> <span class="en">Minimum guaranteed pay when output is low</span><span class="ar">حد أدنى مضمون للأجر عند انخفاض الإنتاج</span></legend>
@@ -1178,7 +1287,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-N3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-N3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-N3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-N3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-N3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-O"><h2><span class="tag">O</span><span class="en">Roles, approvals and privacy</span><span class="ar">الأدوار والاعتمادات والخصوصية</span></h2>
@@ -1189,7 +1299,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O1" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-O1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O1" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-O1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O1" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-O2" data-key="O2" data-title="Who approves the monthly payroll" data-pri="1">
 <legend><span class="num">O2</span><span class="star">&#9733;</span> <span class="en">Who approves the monthly payroll</span><span class="ar">من يعتمد مرتبات الشهر</span></legend>
@@ -1199,7 +1310,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-O2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-O2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-O3" data-key="O3" data-title="Who sees each person's salary" data-pri="1">
 <legend><span class="num">O3</span><span class="star">&#9733;</span> <span class="en">Who sees each person's salary</span><span class="ar">من يرى مرتب كل شخص</span></legend>
@@ -1209,7 +1321,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-O3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-O3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-O4" data-key="O4" data-title="Supervisors" data-pri="0">
 <legend><span class="num">O4</span> <span class="en">Supervisors</span><span class="ar">المشرفون</span></legend>
@@ -1219,7 +1332,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-O4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-O4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-O5" data-key="O5" data-title="Who is alerted about expiring documents, probation ends and contract ends" data-pri="0">
 <legend><span class="num">O5</span> <span class="en">Who is alerted about expiring documents, probation ends and contract ends</span><span class="ar">من يُنبَّه إلى انتهاء المستندات ونهاية فترة الاختبار وانتهاء العقود</span></legend>
@@ -1229,7 +1343,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-O5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-O5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-O6" data-key="O6" data-title="Record of who opened a payslip" data-pri="0">
 <legend><span class="num">O6</span> <span class="en">Record of who opened a payslip</span><span class="ar">سجل من فتح قسيمة المرتب</span></legend>
@@ -1239,7 +1354,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-O6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-O6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-O7" data-key="O7" data-title="How long HR records are kept after a person leaves" data-pri="0">
 <legend><span class="num">O7</span> <span class="en">How long HR records are kept after a person leaves</span><span class="ar">مدة الاحتفاظ بسجلات الموارد البشرية بعد ترك الموظف</span></legend>
@@ -1249,7 +1365,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O7" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-O7" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O7" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-O7"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O7" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-O8" data-key="O8" data-title="Employee consent for storing national ID and bank details" data-pri="0">
 <legend><span class="num">O8</span> <span class="en">Employee consent for storing national ID and bank details</span><span class="ar">موافقة الموظف على حفظ الرقم القومي وبيانات البنك</span></legend>
@@ -1259,7 +1376,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-O8" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-O8" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-O8" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-O8"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-O8" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-P"><h2><span class="tag">P</span><span class="en">Reports and control</span><span class="ar">التقارير والرقابة</span></h2>
@@ -1271,7 +1389,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-P1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-P1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-P1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-P1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-P1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-P2" data-key="P2" data-title="Reports for the owner" data-pri="0">
 <legend><span class="num">P2</span> <span class="en">Reports for the owner</span><span class="ar">تقارير المالك</span></legend>
@@ -1281,7 +1400,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-P2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-P2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-P2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-P2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-P2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-P3" data-key="P3" data-title="Government forms and registers you must fill, and their formats" data-pri="0">
 <legend><span class="num">P3</span> <span class="en">Government forms and registers you must fill, and their formats</span><span class="ar">النماذج والسجلات الحكومية التي يجب ملؤها وصيغها</span></legend>
@@ -1290,7 +1410,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-P3" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-P3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-P3" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-P3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-P3" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-P4" data-key="P4" data-title="The 5 numbers Ahmed wants on his screen every morning" data-pri="0">
 <legend><span class="num">P4</span> <span class="en">The 5 numbers Ahmed wants on his screen every morning</span><span class="ar">الأرقام الخمسة التي يريدها أحمد على شاشته كل صباح</span></legend>
@@ -1299,7 +1420,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-P4" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-P4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-P4" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-P4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-P4" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-P5" data-key="P5" data-title="Alert when a department's pay changes a lot from last month" data-pri="0">
 <legend><span class="num">P5</span> <span class="en">Alert when a department's pay changes a lot from last month</span><span class="ar">تنبيه عند تغيّر مرتبات قسم كثيراً عن الشهر السابق</span></legend>
@@ -1309,7 +1431,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-P5" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-P5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-P5" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-P5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-P5" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-P6" data-key="P6" data-title="Report language" data-pri="0">
 <legend><span class="num">P6</span> <span class="en">Report language</span><span class="ar">لغة التقارير</span></legend>
@@ -1319,7 +1442,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-P6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-P6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-P6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-P6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-P6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 <section id="sec-Q"><h2><span class="tag">Q</span><span class="en">Data and go-live</span><span class="ar">البيانات وبدء التشغيل</span></h2>
@@ -1331,7 +1455,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-Q1" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-Q1" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-Q1" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-Q1"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-Q1" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-Q2" data-key="Q2" data-title="Opening data on the go-live date: leave balances, loan balances, year-to-date pay, insurance numbers" data-pri="0">
 <legend><span class="num">Q2</span> <span class="en">Opening data on the go-live date: leave balances, loan balances, year-to-date pay, insurance numbers</span><span class="ar">بيانات افتتاحية في يوم بدء التشغيل: أرصدة الإجازات وأرصدة القروض والمرتبات منذ بداية السنة وأرقام التأمين</span></legend>
@@ -1341,7 +1466,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-Q2" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-Q2" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-Q2" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-Q2"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-Q2" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-Q3" data-key="Q3" data-title="How we start" data-pri="1">
 <legend><span class="num">Q3</span><span class="star">&#9733;</span> <span class="en">How we start</span><span class="ar">كيف نبدأ</span></legend>
@@ -1351,7 +1477,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-Q3" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-Q3" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-Q3" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-Q3"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-Q3" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-Q4" data-key="Q4" data-title="Who from HR is trained, and when" data-pri="0">
 <legend><span class="num">Q4</span> <span class="en">Who from HR is trained, and when</span><span class="ar">من يتدرب من الموارد البشرية ومتى</span></legend>
@@ -1361,7 +1488,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-Q4" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-Q4" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-Q4" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-Q4"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-Q4" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 <fieldset class="q" id="fs-Q5" data-key="Q5" data-title="Who tests and signs off the HR part" data-pri="0">
 <legend><span class="num">Q5</span> <span class="en">Who tests and signs off the HR part</span><span class="ar">من يختبر جزء الموارد البشرية ويوقّع بقبوله</span></legend>
@@ -1370,7 +1498,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-Q5" value="answered"> <span class="en">I answered below</span><span class="ar">أجبت بالأسفل</span></label>
 <label><input type="radio" name="r-Q5" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-Q5" rows="2" data-ph-en="Your answer" data-ph-ar="إجابتكم"></textarea>
+<label class="cmt" for="n-Q5"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-Q5" rows="3" data-ph-en="Please write your answer with as much detail as you can: rules, numbers, examples, exceptions." data-ph-ar="من فضلكم اكتبوا إجابتكم بأكبر قدر من التفصيل: القواعد والأرقام والأمثلة والاستثناءات."></textarea>
 </fieldset>
 <fieldset class="q pri" id="fs-Q6" data-key="Q6" data-title="Three months of past payroll sheets for us to test the calculation (names replaced by employee numbers)" data-pri="1">
 <legend><span class="num">Q6</span><span class="star">&#9733;</span> <span class="en">Three months of past payroll sheets for us to test the calculation (names replaced by employee numbers)</span><span class="ar">كشوف مرتبات ثلاثة أشهر سابقة لاختبار الحساب (مع استبدال الأسماء بأرقام الموظفين)</span></legend>
@@ -1380,7 +1509,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 <label><input type="radio" name="r-Q6" value="different"> <span class="en">Different</span><span class="ar">مختلف</span></label>
 <label><input type="radio" name="r-Q6" value="unsure"> <span class="en">Not sure yet</span><span class="ar">لست متأكداً بعد</span></label>
 </div>
-<textarea id="n-Q6" rows="2" data-ph-en="Your rule or number, if different" data-ph-ar="قاعدتكم أو الرقم، إن كان مختلفاً"></textarea>
+<label class="cmt" for="n-Q6"><span class="en">Your answer, details and comments</span><span class="ar">إجابتكم وتفاصيلكم وملاحظاتكم</span></label>
+<textarea id="n-Q6" rows="3" data-ph-en="Please add any detail, example, number or comment that helps us, even if the default is right." data-ph-ar="من فضلكم أضيفوا أي تفاصيل أو أمثلة أو أرقام أو ملاحظات تفيدنا، حتى لو كان الافتراضي صحيحاً."></textarea>
 </fieldset>
 </section>
 
@@ -1479,7 +1609,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
     })
     .catch(function(){clearTimeout(tm); btn.disabled=false; st.textContent=L().slow; showOut(b);});
   });
-  load(); setTimeout(refresh,200);
+  load(); setLang(lang); setTimeout(refresh,200);
 })();
 </script>
 </body>
