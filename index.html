@@ -1389,13 +1389,13 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
   var root=document.documentElement,st=document.getElementById('status'),cnt=document.getElementById('count');
   var TT={en:{
     count:function(d,t,pd,pt){return 'Answered '+d+' of '+t+' questions. Priority questions: '+pd+' of '+pt+'.';},
-    sending:'Sending...',sent:'Sent. Thank you. Your answers reached Pathcog.',
+    sending:'Sending... this can take up to 2 minutes. Please keep this page open.',slow:'The email service reported an error, but your answers may still have arrived. To be sure, copy the text below and email it to contact@pathcog.com.',sent:'Sent. Thank you. Your answers reached Pathcog.',
     failed:'Could not send from here. Please copy the text below and email it to contact@pathcog.com.',
     copied:'Copied. You can paste it into an email.',sel:'Select the text below and copy it.',
     confirm:'Sent, but the email service needs a one-time confirmation first. Pathcog will confirm it and your answers will follow. If you do not hear back, copy them and email contact@pathcog.com.'},
   ar:{
     count:function(d,t,pd,pt){return 'تمت الإجابة على '+d+' من '+t+' سؤالاً. الأسئلة ذات الأولوية: '+pd+' من '+pt+'.';},
-    sending:'جارٍ الإرسال...',sent:'تم الإرسال. شكراً لكم. وصلت إجاباتكم إلى Pathcog.',
+    sending:'جارٍ الإرسال... قد يستغرق ذلك حتى دقيقتين. من فضلكم أبقوا هذه الصفحة مفتوحة.',slow:'أبلغت خدمة البريد عن خطأ، لكن قد تكون إجاباتكم وصلت. للتأكد، انسخوا النص بالأسفل وأرسلوه بالبريد إلى contact@pathcog.com.',sent:'تم الإرسال. شكراً لكم. وصلت إجاباتكم إلى Pathcog.',
     failed:'تعذّر الإرسال من هنا. من فضلكم انسخوا النص بالأسفل وأرسلوه بالبريد إلى contact@pathcog.com.',
     copied:'تم النسخ. يمكنكم لصقه في رسالة بريد.',sel:'حدّدوا النص بالأسفل وانسخوه.',
     confirm:'تم الإرسال، لكن خدمة البريد تحتاج إلى تأكيد لمرة واحدة. ستؤكده Pathcog وستصل إجاباتكم بعده. وإن لم يصلكم رد فانسخوا الإجابات وأرسلوها إلى contact@pathcog.com.'}};
@@ -1455,17 +1455,18 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
   });
   document.getElementById('send').addEventListener('click',function(){
     var btn=this,b=build(); btn.disabled=true; st.textContent=L().sending;
-    fetch('https://formsubmit.co/ajax/contact@pathcog.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    var ctl=('AbortController' in window)?new AbortController():null, tm=setTimeout(function(){if(ctl)ctl.abort();},150000);
+    fetch('https://formsubmit.co/ajax/contact@pathcog.com',{method:'POST',signal:ctl?ctl.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({_subject:'Pathcog HR answers - Challenger ('+b.done+' of '+b.total+')',_template:'box',_captcha:'false',name:b.name||'(no name)',role:b.role||'',answers:b.text})})
     .then(function(r){return r.json().catch(function(){return {};});})
     .then(function(j){
-      btn.disabled=false;
+      clearTimeout(tm); btn.disabled=false;
       var m=(j&&j.message)||''; var act=/activat|confirm/i.test(m);
       if(j&&(j.success===true||j.success==='true')&&!act){ st.textContent=L().sent; }
       else if(act){ st.textContent=L().confirm; showOut(b); }
-      else { st.textContent=L().failed+(m?' ['+m.slice(0,120)+']':''); showOut(b); }
+      else { st.textContent=(/server error/i.test(m)?L().slow:L().failed+(m?' ['+m.slice(0,120)+']':'')); showOut(b); }
     })
-    .catch(function(){btn.disabled=false; st.textContent=L().failed; showOut(b);});
+    .catch(function(){clearTimeout(tm); btn.disabled=false; st.textContent=L().slow; showOut(b);});
   });
   load(); setTimeout(refresh,200);
 })();
